@@ -1,0 +1,7 @@
+{
+  "ORD-1001": {"customer": "ayesha@example.com", "status": "delivered", "items": ["Wireless Earbuds Pro"], "total": 89.99, "ordered_at": "2026-11-20", "delivered_at": "2026-11-24", "refunded": 0},
+  "ORD-1002": {"customer": "bilal@example.com", "status": "shipped", "items": ["Mechanical Keyboard", "USB-C Cable"], "total": 134.50, "ordered_at": "2026-12-08", "eta": "2026-12-15", "carrier": "DHL", "tracking": "DHL7781230", "refunded": 0},
+  "ORD-1003": {"customer": "sara@example.com", "status": "processing", "items": ["4K Monitor 27\""], "total": 329.00, "ordered_at": "2026-12-12", "refunded": 0},
+  "ORD-1004": {"customer": "omar@example.com", "status": "delivered", "items": ["Smart Watch S2"], "total": 199.00, "ordered_at": "2026-10-01", "delivered_at": "2026-10-05", "refunded": 0},
+  "ORD-1005": {"customer": "fatima@example.com", "status": "cancelled", "items": ["Laptop Stand"], "total": 45.00, "ordered_at": "2026-12-01", "refunded": 45.00}
+}
